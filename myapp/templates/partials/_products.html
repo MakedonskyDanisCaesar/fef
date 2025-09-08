@@ -1,0 +1,9 @@
+{% if products %}
+  <ul>
+    {% for product in products %}
+      <li><strong>{{ product.title }}</strong> — {{ product.price }}₽</li>
+    {% endfor %}
+  </ul>
+{% else %}
+  <p>Ничего не найдено</p>
+{% endif %}
